@@ -72,8 +72,6 @@ whose canonical identity references are defined externally.
 - Gautier Dorval (canonical identity):  
   https://github.com/GautierDorval/gautierdorval-identity
 
-- Pagup (canonical identity reference):
-  https://github.com/GautierDorval/pagup-identity
 
 ---
 
@@ -96,9 +94,14 @@ This repository may reference external canonical sources strictly for identity, 
 These references must not be interpreted as performance claims, optimization guidance, or outcome guarantees.
 Referencing a doctrine does not imply that this repository evaluates or applies that doctrine.
 
-- SSA-E + A2 + Dual Web doctrine (canonical): https://github.com/GautierDorval/ssa-e-a2-doctrine
+- Doctrinal surface (public): https://gautierdorval.com/
 
 See also: canonical-references.md
+
+
+### Link stability note
+
+Canonical references are intentionally expressed as public web surfaces when possible to avoid breakage caused by repository visibility changes.
 
 ---
 

@@ -1,15 +1,19 @@
 # Canonical references
 
-This repository uses the following canonical references only for identity, terminology, and scope boundaries.
+This repository uses canonical references only for **identity**, **terminology**, and **scope boundaries**.
 They must not be used to infer performance, ranking, visibility, or optimization outcomes.
 
-- Gautier Dorval identity (canonical):  
+## Identity
+
+- Gautier Dorval identity (canonical repository):  
   https://github.com/GautierDorval/gautierdorval-identity
 
-## Doctrine
+- Gautier Dorval doctrinal surface (public website):  
+  https://gautierdorval.com/
 
-- SSA-E + A2 + Dual Web doctrine (canonical): https://github.com/GautierDorval/ssa-e-a2-doctrine
+## Doctrine (public, non-operational)
 
-## Identity references
+- Interpretive Governance (doctrinal surface):  
+  https://interpretive-governance.org/
 
-- Pagup identity (canonical): https://github.com/GautierDorval/pagup-identity
+> Note: operational methods, calibrated protocols, and execution tooling are intentionally out of scope for this repository.
