@@ -59,7 +59,8 @@ If an observation is not listed here, it must not be treated as canonical.
 ## Methodology
 
 - Observations follow the methodology described in `/methodology.md`.
-- Each observation records:
+- Each observation is expected to record the following; actual availability and
+  omissions are stated in each record:
   - context,
   - prompts,
   - outputs,

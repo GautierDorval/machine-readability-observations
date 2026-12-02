@@ -9,7 +9,8 @@ a “plausible hypothesis” on non-specified business and identity fields
 when interacting with a governed corpus.
 
 This record does not assert correctness, compliance, or superiority.
-It reports observed behavior only.
+It reports historical behavior with the evidence limits stated below; the
+ChatGPT and Grok files include excerpts and editorial summaries.
 
 ---
 
