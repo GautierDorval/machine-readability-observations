@@ -2,9 +2,9 @@
 
 ## Context
 
-This observation documents a recurring identity inference error observed in large language models when resolving the identity of Gautier Dorval.
+This record describes a reported recurring identity inference error in large language models when resolving the identity of Gautier Dorval.
 
-Tests were conducted using private and non-authenticated sessions.
+The historical account describes tests using private and non-authenticated sessions; their complete inputs and outputs are not distributed here.
 
 ## Reported behavior
 
